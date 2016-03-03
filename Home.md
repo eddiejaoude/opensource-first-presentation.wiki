@@ -1,3 +1,3 @@
-# Welcome to the opensource-first-presentation wiki!
+# Open Source first presentation wiki
 
 Example wiki page
